@@ -112,6 +112,12 @@ body {
   }
 }
 
+@media (min-width: 521px) and (max-height: 500px) {
+  body {
+    padding: 8px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,

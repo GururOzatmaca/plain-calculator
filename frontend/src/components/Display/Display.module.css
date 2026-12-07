@@ -26,7 +26,7 @@
 }
 
 .value {
-  font-size: clamp(44px, 4vw, 56px);
+  font-size: 56px;
   font-weight: 300;
   line-height: 1.05;
   letter-spacing: -0.03em;
@@ -41,7 +41,7 @@
 }
 
 .long {
-  font-size: clamp(28px, 2.6vw, 34px);
+  font-size: 34px;
 }
 
 .screen[data-state='loading'] .value {
@@ -84,20 +84,60 @@
 @media (max-width: 520px) {
   .screen {
     flex: 1;
-    min-height: 150px;
+    min-height: 96px;
+    background: transparent;
+    box-shadow: none;
+    border-radius: 0;
+    padding: 8px 8px 12px;
+  }
+
+  .progress {
+    inset: auto 0 0 0;
   }
 
   .value {
-    font-size: 56px;
+    font-size: 64px;
   }
 
   .long {
-    font-size: 34px;
+    font-size: 36px;
+  }
+}
+
+@media (max-width: 520px) and (max-height: 600px) {
+  .value {
+    font-size: 48px;
   }
 }
 
 @media (min-width: 521px) and (max-height: 760px) {
   .screen {
     min-height: 108px;
+  }
+}
+
+@media (min-width: 600px) and (min-height: 900px) {
+  .screen {
+    min-height: 170px;
+  }
+
+  .value {
+    font-size: 64px;
+  }
+}
+
+@media (min-width: 521px) and (max-height: 500px) {
+  .screen {
+    flex: 1;
+    min-height: 0;
+    margin-bottom: 0;
+  }
+
+  .value {
+    font-size: 44px;
+  }
+
+  .long {
+    font-size: 28px;
   }
 }
