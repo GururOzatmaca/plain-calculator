@@ -1,0 +1,33 @@
+.toggle {
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  border: none;
+  background: var(--fn);
+  color: var(--fn-text);
+  box-shadow: var(--key-edge);
+  cursor: pointer;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s var(--ease-out);
+}
+
+.toggle:hover {
+  background: var(--fn-hover);
+}
+
+.toggle:active {
+  transform: scale(0.94);
+}
+
+.toggle:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.toggle svg {
+  width: 18px;
+  height: 18px;
+}
